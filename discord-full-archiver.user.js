@@ -42,9 +42,9 @@
             alertNoScroll: 'Could not find scrollbar.', confirmNoZip: 'Failed to load JSZip. Continue without ZIP?',
             headerTotal: 'Total messages:', headerDate: 'Export date:', headerPart: 'Part', headerOf: 'of', headerPartCount: 'Messages in part:', headerExportChat: 'CHAT EXPORT:',
 
-            // TAB TEXT
+            // TAB
             aboutTitle: 'About the Developer',
-            aboutDesc: 'Hi! I am Adam (discord: elonmusk5948). This script is designed for convenient archiving of Discord chats. With its help, you can save important conversations, roleplay, or data for AI in various formats (TXT, MD, HTML, JSON, CSV). Thank you for downloading and using it! If you have any questions or suggestions, or if you’ve found a bug, just reach out to me on Discord or via the contact details below. The extension is completely free to use. However, if you’d like to support me, I’d be grateful for any donation via my Boosty link below.',
+            aboutDesc: 'Hi! I am Adam (discord: elonmusk5948). This open-source extension is designed for the convenient archiving of Discord chats. You can use it to save important conversations, roleplay sessions, data for neural networks, and more, in a variety of accessible formats (TXT, MD, HTML, JSON, CSV). Thank you for downloading and using it! If you have any questions or suggestions, or if you’ve found a bug, just reach out to me on Discord or via the contact details below. The extension is completely free to use. However, if you’d like to support me, I’d be grateful for any donation via my Boosty link below.',
             aboutThanksTitle: 'Special Thanks',
             aboutThanks: 'Thanks to the Discord community and everyone who tested this script!',
             aboutContactsTitle: 'Contacts & Support',
@@ -71,10 +71,9 @@
             alertNoMsg: 'Сообщения не найдены! Откройте нужный канал, ветку или переписку.',
             alertNoScroll: 'Не удалось найти полосу прокрутки.', confirmNoZip: 'Не удалось загрузить JSZip. Продолжить без ZIP?',
             headerTotal: 'Всего сообщений:', headerDate: 'Дата выгрузки:', headerPart: 'Часть', headerOf: 'из', headerPartCount: 'Сообщений в части:', headerExportChat: 'ЭКСПОРТ ЧАТА:',
-
-            // ABOUT TAB TEXT
+            
             aboutTitle: 'Об авторе',
-            aboutDesc: 'Привет! Меня зовут Adam (дискорд: elonmusk5948). Этот скрипт создан для удобной архивации чатов Discord. С его помощью вы можете сохранять важные переписки, ролевые игры или данные для нейросетей в удобном формате (TXT, MD, HTML, JSON, CSV). Спасибо, что скачали и пользуетесь! Если у вас есть вопросы, предложения или вы нашли баг — пишите мне просто в дискорд или по контактам ниже. Расширение работает на полностью бесплатной основе. Но если вы желаете поддержать меня, буду благодарен любому донатну на мой Boosty ниже',
+            aboutDesc: 'Привет! Меня зовут Adam (дискорд: elonmusk5948). Это расширение с открытым исходным кодом создано для удобной архивации чатов Discord. С его помощью вы можете сохранять важные переписки, ролевые игры, данные для нейросетей и т.п в удобном формате (TXT, MD, HTML, JSON, CSV). Спасибо, что скачали и пользуетесь! Если у вас есть вопросы, предложения или вы нашли баг — пишите мне просто в дискорд или по контактам ниже. Расширение работает на полностью бесплатной основе. Но если вы желаете поддержать меня, буду благодарен любому донатну на мой Boosty ниже',
             aboutThanksTitle: 'Особая благодарность',
             aboutThanks: 'Спасибо сообществу Discord и всем, кто тестировал этот скрипт!',
             aboutContactsTitle: 'Контакты и поддержка',

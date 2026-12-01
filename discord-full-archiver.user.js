@@ -2,7 +2,7 @@
 // @name         Discord Chat Exporter (Channels, Threads & Tupperbox)
 // @namespace    http://tampermonkey.net
 // @version      4.0
-// @description  Экспорт Discord: TXT/MD/HTML/JSON/CSV, ZIP с медиа, реакции, пропуск ботов, Alt+E
+// @description  Discord Export: TXT/MD/HTML/JSON/CSV, ZIP with media, mode, skip bots, Alt+E
 // @author       Adam (elonmusk5948)
 // @match        https://discord.com/*
 // @match        https://*.discord.com/*
@@ -18,7 +18,7 @@
     let isRunning = false;
     let mainBtn = null;
     let modal = null;
-    let currentTab = 'settings'; // 'settings' & 'about'
+    let currentTab = 'settings'; // 'settings' & 'about
     const STRINGS = {
         en: {
             btnExport: 'Export chat', btnStopSave: 'Stop & save', btnCollecting: 'Collecting',
@@ -42,7 +42,7 @@
             alertNoScroll: 'Could not find scrollbar.', confirmNoZip: 'Failed to load JSZip. Continue without ZIP?',
             headerTotal: 'Total messages:', headerDate: 'Export date:', headerPart: 'Part', headerOf: 'of', headerPartCount: 'Messages in part:', headerExportChat: 'CHAT EXPORT:',
 
-            // ABOUT TAB TEXT
+            // TAB TEXT
             aboutTitle: 'About the Developer',
             aboutDesc: 'Hi! I am Adam (discord: elonmusk5948). This script is designed for convenient archiving of Discord chats. With its help, you can save important conversations, roleplay, or data for AI in various formats (TXT, MD, HTML, JSON, CSV). Thank you for downloading and using it! If you have any questions or suggestions, or if you’ve found a bug, just reach out to me on Discord or via the contact details below. The extension is completely free to use. However, if you’d like to support me, I’d be grateful for any donation via my Boosty link below.',
             aboutThanksTitle: 'Special Thanks',
@@ -117,7 +117,6 @@
         };
     }
 
-    // -------------- UI -----
     function updateMainBtnStyle() {
         if (!mainBtn || isRunning) return;
         const c = getThemeCSS();

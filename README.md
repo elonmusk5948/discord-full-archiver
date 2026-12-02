@@ -1,7 +1,5 @@
 # Discord Full Archiver (Tupperbox Support) 🗂️
 
-[![Support on Boosty](https://shields.io)](https://boosty.to/elonmusk5948)
-
 A free, open-source userscript for Tampermonkey that allows you to export Discord channels, threads, and DMs. Unlike other paid tools, this script is 100% free and fully supports roleplay bots like **Tupperbox**.
 
 ## Features
@@ -27,7 +25,7 @@ A free, open-source userscript for Tampermonkey that allows you to export Discor
 4. The script will automatically scroll to the top and save the file. *(You can also stop it manually at any time by clicking the button again).*
 
 ## Supporting the project 💛
-The utility is completely free and open-source. If you find it useful, you can support its development via [Boosty](https://boosty.to/elonmusk5948).
+* **The utility is completely free and open-source. If you find it useful, you can support its development via** [Boosty](https://boosty.to/elonmusk5948).
 * **Email:** kitfisto7878@gmail.com
 
 ---
